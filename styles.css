@@ -1,0 +1,44 @@
+/* ==========================================
+   PROYECTO NINE - ESTILOS FINOS Y GLOBALES
+   ========================================== */
+
+/* --- 1. LIMPIEZA DE INPUTS NUMÉRICOS --- */
+/* Elimina las molestas flechitas que los navegadores le ponen a los inputs de números */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield; /* Soporte limpio para Firefox */
+}
+
+/* --- 2. BARRA DE DESPLAZAMIENTO (SCROLLBAR) TÉCNICA --- */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* El fondo de la pista por donde baja la barra */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; 
+}
+
+/* El "pulgar" o barra que agarras para bajar */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1e293b; 
+  border-radius: 4px;
+  border: 2px solid #060913; /* Crea un espacio vacío alrededor de la barra */
+}
+
+/* El brillo cuando le pasas el ratón por encima */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8; 
+}
+
+/* Soporte para Firefox (que usa una sintaxis distinta para el scroll) */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #1e293b transparent;
+}

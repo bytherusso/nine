@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Lógico | Proyecto Nine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { fontFamily: { mono: ['ui-monospace', 'monospace'] } } }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="flex h-screen w-screen bg-[#060913] text-white font-mono overflow-hidden selection:bg-[#38bdf8] selection:text-[#0b1221]">
+
+  <div id="app-container" class="flex w-full h-full"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
